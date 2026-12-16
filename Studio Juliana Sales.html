@@ -1,0 +1,519 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Studio Juliana Sales</title>
+<meta name="claude:search" content="Landing page de um studio de beleza natural com nanoblading, brow lamination, lash lifting e nano lips. No topo, uma cena 3D de fios de sobrancelha que se montam e giram com o cursor. Os serviços ficam num índice interativo e o agendamento é pelo WhatsApp. Tons de areia e rosé, tipografia serifada leve.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Studio Juliana Sales em São Miguel do Guamá: nanoblading, brow lamination, lash lifting e nano lips para um olhar natural. Agende pelo WhatsApp.">
+<meta property="og:title" content="Studio Juliana Sales | Beleza natural">
+<meta property="og:description" content="Nanoblading, brow lamination, lash lifting e nano lips em São Miguel do Guamá. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Albert+Sans:wght@400;500;600&display=swap">
+<style>
+/* Light theme only. Layout: left-aligned. One bold moment (the 3D brow assembling in the hero); everything else is quiet type, thin rules and one interactive service index. */
+:root {
+  --bg: #FFFDFA;
+  --bg-alt: #F8F2EA;
+  --ink: #4A3B32;
+  --ink-soft: #7A675B;
+  --rose: #C97C6A;
+  --rose-soft: #D4A59A;
+  --gold: #B08D57;
+  --line: #E6DCCD;
+  --on-rose: #FFFFFF;
+  --rose-text: #A85F4E;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Albert Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gutter-l: max(16px, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, env(safe-area-inset-right, 0px));
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.65 var(--font-body); -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 300; margin: 0; text-wrap: balance; font-variation-settings: "opsz" 144; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--rose); outline-offset: 3px; border-radius: 4px; }
+
+.wrap { width: 100%; max-width: 1160px; margin-inline: auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+section { padding-block: clamp(4rem, 9vw, 7.5rem); }
+.alt { background: var(--bg-alt); }
+h2 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.04; letter-spacing: -.025em; }
+.lede { color: var(--ink-soft); max-width: 50ch; margin-top: 1.1rem; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 52px; padding: .85rem 1.7rem; border-radius: 999px; background: var(--rose); color: var(--on-rose); text-decoration: none; font-weight: 600; border: 1.5px solid var(--rose); transition: background .2s, transform .2s; }
+.btn:hover { background: var(--rose-text); border-color: var(--rose-text); color: #fff; transform: translateY(-2px); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--ink-soft); }
+.btn.ghost:hover { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+
+/* Header + hero */
+.top { background: var(--bg-alt); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: env(safe-area-inset-top, 0px); overflow: hidden; }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.1rem; }
+.brand { text-decoration: none; line-height: 1.1; font-family: var(--font-display); font-weight: 500; font-size: 1.3rem; }
+.brand small { display: block; font-family: var(--font-body); font-weight: 400; font-size: .8rem; color: var(--ink-soft); }
+nav { display: flex; align-items: center; gap: 1.75rem; }
+nav a:not(.btn) { text-decoration: none; font-size: .95rem; color: var(--ink-soft); }
+nav a:not(.btn):hover { color: var(--ink); }
+nav .btn { min-height: 44px; padding: .5rem 1.2rem; font-size: .95rem; }
+@media (max-width: 760px) { nav a:not(.btn) { display: none; } }
+
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 1rem clamp(1rem, 4vw, 3rem); align-items: center; padding-block: clamp(1rem, 4vw, 3rem) clamp(2rem, 5vw, 4rem); }
+.hero .wrap > * { min-width: 0; }
+.hero h1 { font-size: clamp(3.1rem, 8.4vw, 7rem); line-height: .96; letter-spacing: -.035em; }
+.hero .sub { margin-top: 1.6rem; max-width: 42ch; font-size: 1.15rem; color: var(--ink-soft); }
+.actions { display: flex; flex-wrap: wrap; gap: .9rem; margin-top: 2rem; }
+.where { margin-top: 1.5rem; font-size: .95rem; color: var(--ink-soft); }
+.art { position: relative; aspect-ratio: 1 / 1.05; max-width: 100%; margin-right: -1.5rem; }
+.art svg, .art canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.art.gl-ready svg.fallback { display: none; }
+@media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } .art { aspect-ratio: 1 / .9; margin-right: 0; } }
+
+/* One orchestrated load sequence */
+@keyframes up { from { opacity: 0; transform: translateY(22px); } }
+.hero .copy > * { animation: up .9s cubic-bezier(.2, .7, .2, 1) both; }
+.hero .copy > :nth-child(2) { animation-delay: .1s; }
+.hero .copy > :nth-child(3) { animation-delay: .2s; }
+.hero .copy > :nth-child(4) { animation-delay: .3s; }
+
+/* About */
+.about .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(1.5rem, 6vw, 5rem); }
+.about .wrap > * { min-width: 0; }
+.about .body { color: var(--ink-soft); max-width: 56ch; }
+.about .body p + p { margin-top: 1rem; }
+.about .body strong { color: var(--ink); font-weight: 600; }
+@media (max-width: 760px) { .about .wrap { grid-template-columns: 1fr; } }
+
+/* Services: interactive index */
+.index { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 5vw, 4rem); margin-top: 3rem; align-items: start; }
+.tabs { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.tab { text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line); cursor: pointer; padding: 1.15rem 0; font-family: var(--font-display); font-weight: 300; font-size: clamp(1.9rem, 4vw, 2.9rem); line-height: 1.05; letter-spacing: -.02em; color: var(--ink-soft); display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: color .25s, padding .25s; min-height: 64px; }
+.tab::after { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--rose); opacity: 0; transform: scale(.4); transition: .25s; flex: none; }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { color: var(--ink); padding-left: 1rem; }
+.tab[aria-selected="true"]::after { opacity: 1; transform: none; }
+.panel { background: var(--bg); border: 1px solid var(--line); border-radius: 28px; padding: clamp(1.5rem, 4vw, 2.5rem); animation: swap .5s cubic-bezier(.2, .7, .2, 1); }
+@keyframes swap { from { opacity: 0; transform: translateY(14px) rotateX(8deg); } }
+.panel svg.art-svg { width: 100%; max-width: 300px; height: auto; color: var(--rose); display: block; margin-bottom: 1.5rem; }
+.panel h3 { font-size: 2rem; letter-spacing: -.02em; margin-bottom: .6rem; }
+.panel p { color: var(--ink-soft); max-width: 44ch; }
+.panel .btn { margin-top: 1.5rem; }
+.also { margin-top: 2rem; color: var(--ink-soft); }
+.also b { color: var(--ink); font-weight: 600; }
+@media (max-width: 860px) { .index { grid-template-columns: 1fr; margin-top: 2rem; } }
+
+/* How it works (a real sequence) */
+.steps { list-style: none; margin: 3rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2.5rem; counter-reset: s; }
+.steps li { border-top: 1px solid var(--ink-soft); padding-top: 1.25rem; counter-increment: s; min-width: 0; }
+.steps li::before { content: counter(s); font-family: var(--font-display); font-size: 3rem; font-weight: 300; line-height: 1; color: var(--rose-text); display: block; margin-bottom: .8rem; }
+.steps h3 { font-size: 1.6rem; margin-bottom: .4rem; letter-spacing: -.01em; }
+.steps p { color: var(--ink-soft); font-size: 1rem; }
+
+/* Why */
+.why { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2.5rem 3rem; margin-top: 3rem; }
+.why > div { border-top: 1px solid var(--line); padding-top: 1.25rem; min-width: 0; }
+.why h3 { font-size: 1.55rem; margin-bottom: .4rem; letter-spacing: -.01em; }
+.why p { color: var(--ink-soft); }
+
+/* Results: uneven grid, placeholders until real photos arrive */
+.shots { display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: clamp(120px, 17vw, 200px); gap: 1rem; margin-top: 2.5rem; }
+.shot { border-radius: 16px; background: var(--bg); border: 1px dashed var(--rose-soft); display: grid; place-items: center; text-align: center; padding: 1rem; color: var(--ink-soft); font-size: .9rem; min-width: 0; }
+.shot b { display: block; color: var(--ink); font-weight: 600; }
+.s1 { grid-column: 1 / 3; grid-row: 1 / 3; } .s2 { grid-column: 3 / 5; grid-row: 1 / 2; } .s3 { grid-column: 5 / 7; grid-row: 1 / 3; } .s4 { grid-column: 3 / 5; grid-row: 2 / 3; }
+@media (max-width: 640px) { .shots { grid-template-columns: repeat(2, 1fr); } .s1, .s2, .s3, .s4 { grid-column: auto; grid-row: auto; } .s1, .s3 { grid-row: span 2; } }
+.results-foot { margin-top: 2rem; }
+
+/* Courses */
+.course { background: color-mix(in srgb, var(--rose) 14%, var(--bg)); color: var(--ink); }
+.course .wrap { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; align-items: center; }
+.course .wrap > * { min-width: 0; }
+.course p { color: var(--ink-soft); max-width: 48ch; margin-top: 1rem; }
+@media (max-width: 760px) { .course .wrap { grid-template-columns: 1fr; } }
+
+/* FAQ */
+.faq { max-width: 780px; margin-top: 2.5rem; border-top: 1px solid var(--line); }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; list-style: none; padding: 1.3rem 2.5rem 1.3rem 0; font-weight: 600; position: relative; min-height: 48px; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; position: absolute; right: .25rem; top: 50%; transform: translateY(-50%); font-size: 1.5rem; color: var(--rose-text); font-weight: 400; transition: transform .2s; }
+details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+details p { padding: 0 2.5rem 1.4rem 0; color: var(--ink-soft); max-width: 60ch; }
+
+/* Final + footer */
+.final h2 { font-size: clamp(2.8rem, 8vw, 6rem); max-width: 14ch; letter-spacing: -.035em; line-height: .98; }
+.number { margin-top: 1.25rem; color: var(--ink-soft); }
+.number b { color: var(--ink); font-weight: 600; user-select: all; }
+footer { border-top: 1px solid var(--line); padding-block: 2rem calc(2rem + 72px); font-size: .92rem; color: var(--ink-soft); }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; }
+footer a { color: var(--ink); }
+
+.float { position: fixed; z-index: 20; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); box-shadow: 0 8px 24px rgba(74, 59, 50, .22); }
+@media (max-width: 480px) { .float span.lbl { display: none; } .float { padding: 0; width: 56px; min-height: 56px; } }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .hero .copy > *, .panel { animation: none; } .btn, .tab { transition: none; } }
+</style>
+
+<div class="top">
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#inicio" aria-label="Studio Juliana Sales, início">Studio Juliana Sales<small>Beleza natural</small></a>
+      <nav aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a class="btn" data-cta="header" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <h1>Beleza natural, desenhada fio a fio.</h1>
+        <p class="sub">Nanoblading, brow lamination, lash lifting e nano lips para realçar o seu olhar e o seu sorriso sem perder a sua expressão.</p>
+        <div class="actions">
+          <a class="btn" data-cta="hero" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5.04-1.6A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.2-2.9.9.9-2.8-.2-.3A8.1 8.1 0 0 1 12.04 3.8Zm-3 3.7c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.2 2.4.9 2.9.7 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3l-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.5-.6-.5Z"/></svg>
+            Agende pelo WhatsApp
+          </a>
+          <a class="btn ghost" href="#servicos">Ver serviços</a>
+        </div>
+        <p class="where">São Miguel do Guamá, PA. Atendimento com hora marcada.</p>
+      </div>
+      <div class="art" role="img" aria-label="Fios de sobrancelha em 3D que se montam sobre um olho com cílios curvados">
+        <canvas id="gl" aria-hidden="true"></canvas>
+        <svg class="fallback" viewBox="0 0 400 420" fill="none" stroke="var(--rose)" stroke-width="3" stroke-linecap="round" aria-hidden="true">
+          <path d="M60 150 Q190 40 340 150" stroke-dasharray="2 9"/><path d="M60 160 Q190 60 340 160" stroke-dasharray="2 9"/>
+          <path d="M80 290 Q200 210 320 290 Q200 350 80 290Z" stroke="var(--ink)"/><circle cx="200" cy="286" r="26" stroke="var(--gold)"/>
+        </svg>
+      </div>
+    </div>
+  </main>
+</div>
+
+<section class="about" aria-labelledby="sobre">
+  <div class="wrap">
+    <h2 id="sobre">Um studio para quem prefere o natural.</h2>
+    <div class="body">
+      <p>O <strong>Studio Juliana Sales</strong> é um espaço de beleza em São Miguel do Guamá, com foco em sobrancelhas, cílios e lábios. A ideia é simples: realçar o que você já tem, com acabamento delicado e resultado que parece seu.</p>
+      <p>Cada técnica é escolhida conforme o seu rosto e o que você quer mudar. Antes e depois do procedimento, você recebe as orientações de cuidado para o resultado durar mais.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="servicos" aria-labelledby="serv-h">
+  <div class="wrap">
+    <h2 id="serv-h">Serviços</h2>
+    <p class="lede">Escolha um procedimento para ver como ele funciona e agendar já com ele selecionado.</p>
+    <div class="index">
+      <div class="tabs" role="tablist" aria-label="Serviços do studio">
+        <button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="true">Nanoblading</button>
+        <button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Brow lamination</button>
+        <button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Lash lifting</button>
+        <button class="tab" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Nano lips</button>
+      </div>
+      <div>
+        <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+          <svg class="art-svg" data-kind="nano" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"></svg>
+          <h3>Nanoblading</h3>
+          <p>Fios desenhados um a um para preencher falhas e definir a sobrancelha com aspecto de fio natural.</p>
+          <a class="btn" data-cta="nanoblading" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Quero%20agendar%20Nanoblading." target="_blank" rel="noopener">Agendar nanoblading</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+          <svg class="art-svg" data-kind="lami" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"></svg>
+          <h3>Brow lamination</h3>
+          <p>Alinha e disciplina os fios da sobrancelha na direção desejada, para um efeito volumoso e penteado.</p>
+          <a class="btn" data-cta="brow-lamination" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Quero%20agendar%20Brow%20Lamination." target="_blank" rel="noopener">Agendar brow lamination</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+          <svg class="art-svg" data-kind="lash" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"></svg>
+          <h3>Lash lifting</h3>
+          <p>Curva e levanta os seus cílios naturais, abrindo o olhar sem precisar de extensão.</p>
+          <a class="btn" data-cta="lash-lifting" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Quero%20agendar%20Lash%20Lifting." target="_blank" rel="noopener">Agendar lash lifting</a>
+        </div>
+        <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+          <svg class="art-svg" viewBox="0 0 240 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M30 62 Q75 28 120 50 Q165 28 210 62 Q120 112 30 62Z"/><path d="M30 62 Q120 76 210 62"/></svg>
+          <h3>Nano lips</h3>
+          <p>Realce suave de cor e contorno nos lábios, com acabamento delicado.</p>
+          <a class="btn" data-cta="nano-lips" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Quero%20agendar%20Nano%20Lips." target="_blank" rel="noopener">Agendar nano lips</a>
+        </div>
+        <p class="also"><b>Também no studio:</b> Dermaplaning e Fox Eyes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="como-h">
+  <div class="wrap">
+    <h2 id="como-h">Como funciona</h2>
+    <ol class="steps">
+      <li><h3>Chame no WhatsApp</h3><p>Toque em agendar e a conversa abre com a mensagem pronta.</p></li>
+      <li><h3>Combine o horário</h3><p>Escolha o serviço, o dia e o horário direto com o studio e tire suas dúvidas.</p></li>
+      <li><h3>Venha ao studio</h3><p>Depois do procedimento, você recebe as orientações para cuidar do resultado.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="dif-h">
+  <div class="wrap">
+    <h2 id="dif-h">Por que escolher o studio</h2>
+    <div class="why">
+      <div><h3>Natural em primeiro lugar</h3><p>O objetivo é realçar o seu rosto, sem exagero e sem máscara.</p></div>
+      <div><h3>Hora marcada</h3><p>Atendimento com agenda, para você ser atendida com calma e sem fila.</p></div>
+      <div><h3>Cuidados pós</h3><p>Você recebe as orientações para cuidar do resultado depois do procedimento.</p></div>
+      <div><h3>Agendamento direto</h3><p>Converse pelo WhatsApp, tire suas dúvidas e escolha o horário.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="resultados" aria-labelledby="res-h">
+  <div class="wrap">
+    <h2 id="res-h">Resultados reais no Instagram</h2>
+    <p class="lede">Veja o trabalho do studio em fotos de antes e depois, looks e procedimentos.</p>
+    <div class="shots">
+      <div class="shot s1"><div><b>Nanoblading</b>Adicione aqui o close da sobrancelha</div></div>
+      <div class="shot s2"><div><b>Brow lamination</b>Adicione aqui o antes e depois</div></div>
+      <div class="shot s3"><div><b>Lash lifting</b>Adicione aqui a foto dos cílios</div></div>
+      <div class="shot s4"><div><b>Nano lips</b>Adicione aqui a foto dos lábios</div></div>
+    </div>
+    <div class="results-foot">
+      <a class="btn ghost" data-cta="instagram" href="https://www.instagram.com/studio_juliianasales02" target="_blank" rel="noopener">Ver o Instagram @studio_juliianasales02</a>
+    </div>
+  </div>
+</section>
+
+<section class="course" aria-labelledby="curso-h">
+  <div class="wrap">
+    <div>
+      <h2 id="curso-h">Cursos Fio a fio</h2>
+      <p>Quer aprender a técnica? O studio também oferece cursos. Chame no WhatsApp para saber sobre as próximas turmas.</p>
+    </div>
+    <div class="actions">
+      <a class="btn" data-cta="curso" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Quero%20saber%20sobre%20os%20cursos%20Fio%20a%20fio." target="_blank" rel="noopener">Quero saber sobre o curso</a>
+    </div>
+  </div>
+</section>
+
+<section id="duvidas" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Dúvidas frequentes</h2>
+    <div class="faq">
+      <details><summary>Como faço para agendar?</summary><p>Toque em qualquer botão de agendamento. O WhatsApp abre com a mensagem pronta e você combina serviço, dia e horário direto com o studio.</p></details>
+      <details><summary>Qual procedimento é o ideal para mim?</summary><p>Depende do seu rosto e do resultado que você quer. Conte o que deseja na conversa e o studio indica a melhor opção.</p></details>
+      <details><summary>Preciso de cuidados depois do procedimento?</summary><p>Sim. Cada procedimento tem orientações próprias de cuidado, que você recebe no atendimento para o resultado ficar bonito por mais tempo.</p></details>
+      <details><summary>Onde fica o studio?</summary><p>Em São Miguel do Guamá, no Pará. O endereço completo é enviado quando você agenda pelo WhatsApp.</p></details>
+      <details><summary>O studio oferece cursos?</summary><p>Sim, os cursos Fio a fio. Chame no WhatsApp para saber sobre as turmas.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="alt final" aria-labelledby="fim-h">
+  <div class="wrap">
+    <h2 id="fim-h">Seu olhar, do seu jeito.</h2>
+    <div class="actions">
+      <a class="btn" data-cta="final" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Agende pelo WhatsApp</a>
+    </div>
+    <p class="number">WhatsApp: <b>(91) 99375-2306</b></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Studio Juliana Sales, São Miguel do Guamá, PA</p>
+    <p><a href="https://www.instagram.com/studio_juliianasales02" target="_blank" rel="noopener">@studio_juliianasales02</a></p>
+  </div>
+</footer>
+
+<a class="btn float" data-cta="flutuante" href="https://wa.me/5591993752306?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.4 15.1L2 22l5.04-1.6A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.3 15l-.3-.2-2.9.9.9-2.8-.2-.3A8.1 8.1 0 0 1 12.04 3.8Zm-3 3.7c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.2 2.4.9 2.9.7 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3l-1.9-.9c-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-2c-.2-.5-.4-.5-.6-.5Z"/></svg>
+  <span class="lbl">Agendar</span>
+</a>
+
+<script>
+(function () {
+  var NS = "http://www.w3.org/2000/svg";
+  function ln(p, x1, y1, x2, y2, o) {
+    var l = document.createElementNS(NS, "line");
+    l.setAttribute("x1", x1.toFixed(1)); l.setAttribute("y1", y1.toFixed(1)); l.setAttribute("x2", x2.toFixed(1)); l.setAttribute("y2", y2.toFixed(1));
+    if (o) l.setAttribute("opacity", o);
+    p.appendChild(l);
+  }
+  // Line art for each service panel
+  document.querySelectorAll("svg.art-svg[data-kind]").forEach(function (svg) {
+    var k = svg.getAttribute("data-kind");
+    if (k === "lash") {
+      var eye = document.createElementNS(NS, "path");
+      eye.setAttribute("d", "M30 82 Q120 28 210 82 Q120 118 30 82Z"); svg.appendChild(eye);
+      for (var i = 0; i <= 10; i++) { var t = .1 + .8 * i / 10, x = 30 + 180 * t, y = 82 - 4 * 54 * t * (1 - t) * 0.5 * 2 / 2; ln(svg, x, y, x + (t - .5) * 22, y - 18 + Math.abs(t - .5) * 8); }
+      return;
+    }
+    for (var j = 0; j <= 22; j++) {
+      var u = j / 22, a = 1 - u, x2 = a * a * 20 + 2 * a * u * 120 + u * u * 220, y2 = a * a * 84 + 2 * a * u * 14 + u * u * 74;
+      var h = 6 + 10 * Math.sin(Math.PI * (.1 + .8 * u));
+      if (k === "lami") ln(svg, x2, y2 + h * .4, x2 + 1, y2 - h * 1.4);
+      else ln(svg, x2 - 2, y2 + h * .5, x2 + 9, y2 - h * .9);
+    }
+  });
+
+  // Service index: tabs with keyboard support
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  function pick(i, focus) {
+    tabs.forEach(function (t, n) {
+      var on = n === i;
+      t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { pick(i); });
+    t.addEventListener("keydown", function (e) {
+      var n = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (n) { e.preventDefault(); pick((i + n + tabs.length) % tabs.length, true); }
+    });
+  });
+
+  // Hero 3D with no libraries: 3D points, perspective projection, drawn on a 2D canvas.
+  // The brow hairs assemble one by one, then the whole scene turns with the cursor.
+  (function hero3d() {
+    var canvas = document.getElementById("gl");
+    if (!canvas || !canvas.getContext) return;
+    var ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    var art = canvas.parentNode;
+    art.classList.add("gl-ready");
+    var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var seed = 7;
+    function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }
+    function css(n, d) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim() || d; }
+    var col = { rose: "#C97C6A", soft: "#D4A59A", gold: "#B08D57", ink: "#4A3B32" };
+    function recolor() { col.rose = css("--rose", col.rose); col.soft = css("--rose-soft", col.soft); col.gold = css("--gold", col.gold); col.ink = css("--ink", col.ink); }
+    recolor();
+
+    // Eyebrow hairs
+    var hairs = [], P0 = [-125, 40], P1 = [-15, 118], P2 = [125, 42], N = 110;
+    for (var i = 0; i <= N; i++) {
+      var t = i / N, u = 1 - t;
+      var x = u * u * P0[0] + 2 * u * t * P1[0] + t * t * P2[0], y = u * u * P0[1] + 2 * u * t * P1[1] + t * t * P2[1];
+      var dx = 2 * u * (P1[0] - P0[0]) + 2 * t * (P2[0] - P1[0]), dy = 2 * u * (P1[1] - P0[1]) + 2 * t * (P2[1] - P1[1]);
+      var len = Math.hypot(dx, dy); dx /= len; dy /= len;
+      var nx = -dy, ny = dx, half = 3 + 11 * Math.pow(Math.sin(Math.PI * (0.08 + 0.84 * t)), 0.7);
+      var wob = (rnd() - 0.5) * 4, lean = 11 + rnd() * 5, s = -half * 0.85 + wob, e = half * 0.7 + wob;
+      var z0 = (rnd() - 0.5) * 34, z1 = z0 + (rnd() - 0.5) * 10;
+      var a = [x + nx * s, y + ny * s, z0], b = [x + nx * e + dx * lean, y + ny * e + dy * lean, z1];
+      var m = [(a[0] + b[0]) / 2 - dy * 2.2 * (rnd() - 0.3), (a[1] + b[1]) / 2 + dx * 2.2 * (rnd() - 0.3), (z0 + z1) / 2];
+      var pk = rnd();
+      hairs.push({ p: [a, m, b], c: pk < 0.78 ? "rose" : (pk < 0.92 ? "soft" : "gold"), w: 1.7 + rnd() * 1.5, ph: rnd() * 6.28, amp: 3 + rnd() * 7, dl: t * 1.6, fx: (rnd() - 0.5) * 120, fz: 60 + rnd() * 120 });
+    }
+    // Eye outline, lashes, dust
+    function quad(p0, p1, p2, n) { var o = []; for (var k = 0; k <= n; k++) { var q = k / n, r = 1 - q; o.push([r * r * p0[0] + 2 * r * q * p1[0] + q * q * p2[0], r * r * p0[1] + 2 * r * q * p1[1] + q * q * p2[1], 0]); } return o; }
+    var upper = quad([-105, -62], [0, -2], [105, -62], 28), lower = quad([-105, -62], [0, -122], [105, -62], 28), lashes = [];
+    for (var k = 0; k <= 14; k++) {
+      var tt = 0.1 + 0.8 * k / 14, uu = 1 - tt;
+      var lx = 105 * (2 * tt - 1), ly = -62 * (uu * uu + tt * tt) - 4 * uu * tt;
+      var ang = (tt - 0.5) * 1.3, L = 24 - Math.abs(tt - 0.55) * 16, dxl = Math.sin(ang), dyl = Math.cos(ang);
+      lashes.push([[lx, ly + 1, 0], [lx + dxl * L * 0.5 + dyl * 2, ly + dyl * L * 0.5 - dxl * 2, 0], [lx + dxl * L, ly + dyl * L, 0]]);
+    }
+    var dust = [];
+    for (var d = 0; d < 90; d++) dust.push({ p: [(rnd() - 0.5) * 340, (rnd() - 0.5) * 300, (rnd() - 0.5) * 220], r: 1 + rnd() * 2.2, ph: rnd() * 6.28 });
+
+    // Canvas size and projection
+    var W = 1, H = 1, K = 1, dpr = 1, F = 700;
+    function size() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var w = art.clientWidth, h = art.clientHeight; if (!w || !h) return;
+      W = canvas.width = Math.round(w * dpr); H = canvas.height = Math.round(h * dpr);
+      K = Math.min(W / 330, H / 290);
+    }
+    size();
+    var ry = 0, rx = 0, cY = 1, sY = 0, cX = 1, sX = 0, oy = 0;
+    function pr(p, ox, oyy, oz) {
+      var x = p[0] + ox, y = p[1] + oyy, z = p[2] + oz;
+      var x1 = x * cY + z * sY, z1 = -x * sY + z * cY;
+      var y1 = y * cX - z1 * sX, z2 = y * sX + z1 * cX;
+      var s = F / (F - z2);
+      return [W / 2 + x1 * s * K, H / 2 - (y1 + oy) * s * K, s, z2];
+    }
+    function ease(v) { v = Math.max(0, Math.min(1, v)); return 1 - Math.pow(1 - v, 3); }
+
+    var tx = 0, ty = 0, hasPtr = false, t0 = performance.now(), running = false;
+    addEventListener("pointermove", function (e) { tx = (e.clientX / innerWidth - 0.5) * 2; ty = (e.clientY / innerHeight - 0.5) * 2; hasPtr = true; }, { passive: true });
+
+    function draw(t) {
+      ctx.clearRect(0, 0, W, H);
+      var gy = hasPtr ? tx * 0.55 : Math.sin(t * 0.6) * 0.3, gx = hasPtr ? ty * 0.3 : Math.cos(t * 0.45) * 0.12;
+      if (reduce) { gy = -0.25; gx = 0; }
+      ry += (gy - ry) * 0.06; rx += (gx - rx) * 0.06;
+      cY = Math.cos(ry); sY = Math.sin(ry); cX = Math.cos(rx); sX = Math.sin(rx);
+      oy = window.scrollY > 0 ? Math.min(window.scrollY, 600) * 0.06 * -1 : 0;
+      ctx.lineCap = "round"; ctx.lineJoin = "round";
+
+      // dust (behind)
+      ctx.fillStyle = col.gold;
+      for (var i2 = 0; i2 < dust.length; i2++) {
+        var dd = dust[i2], q = pr(dd.p, 0, Math.sin(t * 0.4 + dd.ph) * 5, 0);
+        ctx.globalAlpha = (0.25 + 0.35 * Math.max(0, Math.min(1, (q[3] + 110) / 220))) * (reduce ? 1 : ease(t / 1.5));
+        ctx.beginPath(); ctx.arc(q[0], q[1], dd.r * q[2] * dpr * 1.3, 0, 6.2832); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+
+      // eye
+      var eq = reduce ? 1 : ease((t - 1.2) / 1.0);
+      if (eq > 0.01) {
+        function ep(p, zz) { return pr([p[0] * eq, -62 + (p[1] + 62) * eq, (zz || 0) * eq], 0, 0, 0); }
+        ctx.globalAlpha = eq; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.8 * K;
+        [upper, lower].forEach(function (c) { ctx.beginPath(); c.forEach(function (p, j) { var q = ep(p); j ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }); ctx.stroke(); });
+        var ic = ep([0, -62], 4), ir = 23 * ic[2] * K * eq;
+        var gr = ctx.createRadialGradient(ic[0] - ir * 0.3, ic[1] - ir * 0.35, ir * 0.1, ic[0], ic[1], ir);
+        gr.addColorStop(0, "#fff6e4"); gr.addColorStop(0.3, col.gold); gr.addColorStop(1, col.gold);
+        ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(ic[0], ic[1], ir, 0, 6.2832); ctx.fill();
+        ctx.lineWidth = 1.2 * K; ctx.stroke();
+        var pc = ep([0, -62], 26); ctx.fillStyle = col.ink; ctx.beginPath(); ctx.arc(pc[0], pc[1], 9 * pc[2] * K * eq, 0, 6.2832); ctx.fill();
+        ctx.fillStyle = "#fff"; ctx.globalAlpha = 0.7 * eq; ctx.beginPath(); ctx.arc(pc[0] - 3 * K, pc[1] - 3 * K, 2.4 * K, 0, 6.2832); ctx.fill();
+        ctx.globalAlpha = eq; ctx.strokeStyle = col.ink; ctx.lineWidth = 1.5 * K;
+        lashes.forEach(function (l) { var a0 = ep(l[0]), a1 = ep(l[1]), a2 = ep(l[2]); ctx.beginPath(); ctx.moveTo(a0[0], a0[1]); ctx.quadraticCurveTo(2 * a1[0] - (a0[0] + a2[0]) / 2, 2 * a1[1] - (a0[1] + a2[1]) / 2, a2[0], a2[1]); ctx.stroke(); });
+        ctx.globalAlpha = 1;
+      }
+
+      // hairs, far to near
+      var list = [];
+      for (var h = 0; h < hairs.length; h++) {
+        var hr = hairs[h], qq = reduce ? 1 : ease((t - 0.2 - hr.dl) / 1.1);
+        if (qq <= 0.001) continue;
+        var ox = (1 - qq) * hr.fx, oyy = (1 - qq) * -90, oz = Math.sin(t * 1.1 + hr.ph) * hr.amp * qq + (1 - qq) * hr.fz;
+        var pts = hr.p.map(function (p) { return pr(p, ox, oyy, oz); });
+        list.push({ h: hr, q: qq, pts: pts, z: pts[1][3] });
+      }
+      list.sort(function (a, b) { return a.z - b.z; });
+      list.forEach(function (it) {
+        var pts = it.pts, depth = Math.max(0, Math.min(1, (it.z + 40) / 80));
+        ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]);
+        ctx.quadraticCurveTo(2 * pts[1][0] - (pts[0][0] + pts[2][0]) / 2, 2 * pts[1][1] - (pts[0][1] + pts[2][1]) / 2, pts[2][0], pts[2][1]);
+        ctx.strokeStyle = col[it.h.c]; ctx.lineWidth = it.h.w * pts[1][2] * K * (0.4 + 0.6 * it.q);
+        ctx.globalAlpha = it.q * (0.62 + 0.38 * depth); ctx.stroke();
+        ctx.save(); ctx.translate(-0.7 * dpr, -0.7 * dpr); ctx.strokeStyle = "#ffffff"; ctx.lineWidth *= 0.32; ctx.globalAlpha = it.q * 0.4 * depth; ctx.stroke(); ctx.restore();
+      });
+      ctx.globalAlpha = 1;
+    }
+    function loop(now) { if (!running) return; draw((now - t0) / 1000); requestAnimationFrame(loop); }
+    try { new ResizeObserver(function () { size(); if (!running) draw(reduce ? 9 : (performance.now() - t0) / 1000); }).observe(art); } catch (e) { addEventListener("resize", size); }
+    if (reduce) { draw(9); return; }
+    try {
+      new IntersectionObserver(function (en) {
+        var on = en[0].isIntersecting;
+        if (on && !running) { running = true; requestAnimationFrame(loop); } else if (!on) { running = false; }
+      }).observe(art);
+    } catch (e) { running = true; requestAnimationFrame(loop); }
+  })();
+
+  // Conversion tracking (dataLayer, if the site has one)
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("[data-cta]") : null;
+    if (!a) return;
+    try { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: "whatsapp_click", cta: a.getAttribute("data-cta") }); } catch (err) {}
+  });
+})();
+</script>
+
+</body></html>
